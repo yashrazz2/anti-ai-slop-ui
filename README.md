@@ -20,7 +20,7 @@ Or copy `SKILL.md`, `references/`, `assets/`, and `scripts/` into your local `.c
 
 ## Run the Slop Scanner
 
-    node scripts/check-slop.mjs ./public
+    node scripts/check-slop.js ./public
 
 ## Structure
 
@@ -36,7 +36,7 @@ Or copy `SKILL.md`, `references/`, `assets/`, and `scripts/` into your local `.c
     │   ├── component-states.md
     │   └── design-tokens.md
     └── scripts/
-        └── check-slop.mjs
+        └── check-slop.js
 
 ## License
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-import { readdirSync, readFileSync, statSync } from "node:fs";
-import { extname, join } from "node:path";
+const { readdirSync, readFileSync, statSync } = require("node:fs");
+const { extname, join } = require("node:path");
 
 const TARGET_DIR = process.argv[2] || ".";
 const EXTENSIONS = new Set([".html", ".css", ".js", ".mjs", ".ts", ".tsx", ".jsx"]);
